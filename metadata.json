@@ -1,0 +1,6 @@
+{
+  "name": "Frostline",
+  "description": "Winter emergency coordination platform helping individuals, communities, and first responders locate warming centers, report hazards, coordinate neighbor aid, and prepare for extreme cold.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
