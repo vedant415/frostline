@@ -1,7 +1,9 @@
 {
-  "name": "react-example",
+  "name": "frostline",
+  "description": "Winter emergency coordination platform for individuals, communities, and first responders.",
+  "license": "Apache-2.0",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
